@@ -70,7 +70,12 @@
     .
 }
 @media(max-width:576px){
-    
+    .l{
+        width: 322px;
+    }
+    .n{
+        width: 322px;
+    }
     .t{
         grid-template-columns: 1fr;
         background-color: rgb(220, 220, 220);
